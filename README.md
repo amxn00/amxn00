@@ -29,12 +29,25 @@ A Python learning/evaluation repository focused on order failures, cancellations
 ### ShopLedger AI
 A team hackathon prototype exploring bill capture, shop ledgers, and AI-assisted information retrieval for local shopkeepers.
 
-## Skills I'm developing
+## Project status
 
-- **Languages:** Python, JavaScript, HTML, CSS
-- **Frontend:** React, responsive UI, DOM manipulation
-- **Tools:** Git, GitHub, VS Code
-- **Interests:** AI/ML, prompt engineering, product design, full-stack development
+| Project | Status | What it demonstrates |
+| --- | --- | --- |
+| [RepoLens](https://github.com/amxn00/repolens) | Live demo | TypeScript application, public API integration, transparent heuristics, tests and CI |
+| [Portfolio website](https://github.com/amxn00/amxn00.github.io) | Live website | Responsive HTML/CSS/JavaScript, motion preferences and accessible interactions |
+| [OrderOps](https://github.com/amxn00/OrderOps-Open-Source-Evaluation) | Evaluation in progress | Python, order lifecycle rules, idempotency and refund reconciliation |
+| ShopLedger AI | Team prototype | Product thinking for local shop workflows and AI-assisted information retrieval |
+
+ShopLedger AI was a team hackathon prototype; it is not presented as a deployed product. OrderOps is an evaluation exercise and is not presented as complete.
+
+## Current learning focus
+
+- **Programming:** Python and JavaScript fundamentals, problem solving and writing maintainable code
+- **Frontend:** React, TypeScript, responsive interfaces and browser APIs
+- **Engineering practice:** Git workflows, automated tests, CI, debugging and clear technical documentation
+- **Product interests:** AI/ML applications, developer tools and practical software for real users
+
+I try to make project claims specific and verifiable: demos are labeled as demos, prototypes as prototypes, and work in progress as work in progress.
 
 ## Let's connect
 
