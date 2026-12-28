@@ -1,13 +1,13 @@
 # Hey, I'm Aman Kumar 👋
 
-**B.Tech Artificial Intelligence student | Aspiring software developer**
+**B.Tech Artificial Intelligence student | Aspiring AI and software developer**
 
-I enjoy turning ideas into practical web experiences, exploring AI-powered products, and learning by building. I'm currently strengthening my foundations in Python, JavaScript, frontend development, and full-stack engineering.
+I'm interested in building AI-powered products that solve real problems, not just generate answers. I enjoy exploring how AI agents can be made more useful and reliable, and how technologies like RAG and semantic search can make information easier to find and work with. I learn best by experimenting, building projects, and improving them along the way.
 
 - 🎓 B.Tech in Artificial Intelligence, K.R. Mangalam University
 - 🌱 Currently learning: Python, JavaScript, React, and full-stack development
-- 🛠️ Interested in: AI-powered applications, frontend engineering, developer tools, and product building
-- 🤝 Open to: meaningful projects, learning opportunities, and internships
+- 🛠️ Interested in: AI agents, agent evaluation and reliability, RAG, semantic search, and practical AI applications
+- 🤝 Open to: meaningful projects, collaboration, learning opportunities, and internships
 
 ## Featured projects
 
