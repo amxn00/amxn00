@@ -20,7 +20,6 @@ A GitHub portfolio analyzer for students and early-career developers. It reviews
 A location-aware weather dashboard with city search, current conditions, hourly and 7-day forecasts, air quality, UV, and daylight information. Uses public Open-Meteo APIs without an API key or backend.
 
 **Stack:** JavaScript, HTML, CSS, Open-Meteo APIs  
-**[Open WeatherSpace](https://amxn00.github.io/weatherSpace/)**
 
 ### [TaskFlow](https://github.com/amxn00/TaskFlow)
 A local-first task manager with daily and upcoming views, project and priority organization, search, progress summaries, and iCalendar export. Task data stays in browser storage; no account is required.
