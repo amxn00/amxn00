@@ -14,8 +14,17 @@ I'm interested in building AI-powered products that solve real problems, not jus
 ### [RepoLens](https://github.com/amxn00/repolens)
 A GitHub portfolio analyzer for students and early-career developers. It reviews public profile and repository signals, explains a portfolio-readiness score, and suggests actionable improvements.
 
-**Stack:** React 19, TypeScript, TanStack Start  
-**[Live demo](https://amxn00-repolens.lovable.app)**
+**Stack:** React 19, TypeScript, TanStack Start
+
+### [WeatherSpace](https://github.com/amxn00/weatherSpace)
+A location-aware weather dashboard with city search, current conditions, hourly and 7-day forecasts, air quality, UV, and daylight information. Uses public Open-Meteo APIs without an API key or backend.
+
+**Stack:** JavaScript, HTML, CSS, Open-Meteo APIs  
+
+### [TaskFlow](https://github.com/amxn00/TaskFlow)
+A local-first task manager with daily and upcoming views, project and priority organization, search, progress summaries, and iCalendar export. Task data stays in browser storage; no account is required.
+
+**Stack:** React 18, TypeScript, Vite, Vitest
 
 ### [Portfolio website](https://github.com/amxn00/amxn00.github.io)
 My personal portfolio, built as a responsive static website with interactive motion effects and reduced-motion support.
@@ -24,17 +33,18 @@ My personal portfolio, built as a responsive static website with interactive mot
 **[Visit website](https://amxn00.github.io)**
 
 ### [OrderOps — Open-source evaluation](https://github.com/amxn00/OrderOps-Open-Source-Evaluation)
-A Python learning/evaluation repository focused on order failures, cancellations, and refund reconciliation. This is an in-progress evaluation exercise.
+A Python learning/evaluation repository focused on order failures, cancellations, idempotency, and refund reconciliation. An in-progress evaluation exercise using synthetic challenge data.
 
 ### ShopLedger AI
 A team hackathon prototype exploring bill capture, shop ledgers, and AI-assisted information retrieval for local shopkeepers.
 
 ## Skills I'm developing
 
-- **Languages:** Python, JavaScript, HTML, CSS
-- **Frontend:** React, responsive UI, DOM manipulation
-- **Tools:** Git, GitHub, VS Code
-- **Interests:** AI/ML, prompt engineering, product design, full-stack development
+- **Languages:** Python, JavaScript, TypeScript, HTML, CSS
+- **Frontend:** React, Vite, responsive interfaces, accessible interactions
+- **Testing:** Vitest, Node.js test runner, Playwright (project-level browser testing)
+- **Tools:** Git, GitHub, GitHub Actions, VS Code
+- **Interests:** AI agents, agent evaluation and reliability, RAG, semantic search, practical AI applications
 
 ## Let's connect
 
