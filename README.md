@@ -17,6 +17,27 @@ A GitHub portfolio analyzer for students and early-career developers. It reviews
 **Stack:** React 19, TypeScript, TanStack Start  
 **[Live demo](https://amxn00-repolens.lovable.app)**
 
+### [ClipVault](https://github.com/amxn00/ClipVault)
+A local-first bookmark and resource manager for saving links, organizing collections, adding notes and tags, and finding useful resources again. Data stays in browser storage.
+
+**Stack:** HTML, CSS, vanilla JavaScript  
+**[Live app](https://clipvault-black.vercel.app)**
+
+### [TaskFlow](https://github.com/amxn00/TaskFlow)
+A local-first task manager with daily planning, priority views, progress summaries, and calendar export.
+
+**Stack:** React, TypeScript, Vite
+
+### [WeatherSpace](https://github.com/amxn00/weatherSpace)
+A responsive weather dashboard with city search, geolocation, hourly and seven-day forecasts, and air-quality information using Open-Meteo.
+
+**Stack:** HTML, CSS, JavaScript, Open-Meteo API
+
+### [FocusForge](https://github.com/amxn00/FocusForge)
+A study planner and focus companion featuring a Pomodoro timer, task tracking, progress insights, and a 3D interface.
+
+**Stack:** JavaScript, Three.js, Firebase
+
 ### [Portfolio website](https://github.com/amxn00/amxn00.github.io)
 My personal portfolio, built as a responsive static website with interactive motion effects and reduced-motion support.
 
@@ -25,9 +46,6 @@ My personal portfolio, built as a responsive static website with interactive mot
 
 ### [OrderOps — Open-source evaluation](https://github.com/amxn00/OrderOps-Open-Source-Evaluation)
 A Python learning/evaluation repository focused on order failures, cancellations, and refund reconciliation. This is an in-progress evaluation exercise.
-
-### ShopLedger AI
-A team hackathon prototype exploring bill capture, shop ledgers, and AI-assisted information retrieval for local shopkeepers.
 
 ## Skills I'm developing
 
